@@ -26,9 +26,9 @@ hooks/check-update.sh   optional session-start check for updates
 
 ## Use it in a repo
 
-1. Copy the skill in, from the repo's root (change `v0.1.0` to the version you want; see Releases):
+1. Copy the latest release in, from the repo's root. For a specific version, replace the `v=$(…)` part with `v=v0.1.1` (versions are under Releases):
    ```bash
-   d=$(mktemp -d) && git clone -q --depth 1 --branch v0.1.0 https://github.com/jonah0/claude-kit.git "$d" && mkdir -p .claude/skills/claude-kit && rsync -a --delete --exclude .git --exclude .gitignore "$d/" .claude/skills/claude-kit/
+   u=https://github.com/jonah0/claude-kit.git && v=v$(git ls-remote --tags --refs "$u" 'v*' | sed 's#.*refs/tags/v##' | grep -E '^[0-9]+\.[0-9]+\.[0-9]+$' | sort -t. -k1,1n -k2,2n -k3,3n | tail -n 1) && d=$(mktemp -d) && git -c advice.detachedHead=false clone -q --depth 1 --branch "$v" "$u" "$d" && mkdir -p .claude/skills/claude-kit && rsync -a --delete --exclude .git --exclude .gitignore "$d/" .claude/skills/claude-kit/ && echo "Installed claude-kit $v"
    ```
 2. Ask Claude: "Set this repo up with claude-kit" (or "Migrate this repo to claude-kit" if it already has a Claude setup).
 
