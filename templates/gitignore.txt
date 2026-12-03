@@ -1,0 +1,8 @@
+*.gitignore
+!.gitignore
+
+.tools/
+.DS_Store
+.claude/settings.local.json
+# pptx-decks skill: built decks and renders
+decks/out/

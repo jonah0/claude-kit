@@ -1,0 +1,5 @@
+# CLAUDE.md
+
+Rules in `.claude/rules/` load every session, and this repo owns them: change them in place. They started from the `claude-kit` skill; the kit version last applied is in [claude-kit-applied](claude-kit-applied). Repo facts: [project.md](project.md).
+
+@MEMORY.md
