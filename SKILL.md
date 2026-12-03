@@ -2,7 +2,7 @@
 name: claude-kit
 description: Sets up, migrates and updates this repo's Claude working process (rules, memory, issue and git habits, specialist skills) from versioned templates. Use only when the owner asks to set up a repo, adopt or migrate to the kit, apply a kit update, or update the kit skill itself. Not for everyday tasks.
 metadata:
-  version: 0.1.0
+  version: 0.1.1
   source: https://github.com/jonah0/claude-kit
 ---
 

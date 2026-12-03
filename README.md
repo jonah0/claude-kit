@@ -42,6 +42,7 @@ When a new version is out, ask Claude in the repo: "Update the claude-kit skill"
 2. Add a CHANGELOG entry in its format: every change with its file, action, exact text, how to merge into a repo that edited the file, and any owner decision. Pick the version by semver.
 3. Set `metadata.version` in SKILL.md to match, and point `metadata.source` at your repo if you forked.
 4. Commit, tag `v<version>`, push with `--tags`.
+5. On GitHub, draft a release from tag `v<version>`, titled `v<version>`, and paste this version's CHANGELOG section into the release.
 
 ## Not universal
 

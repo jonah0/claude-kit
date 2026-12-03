@@ -1,6 +1,6 @@
 # Changelog
 
-Claude applies these entries to repos ([apply-update](guides/apply-update.md)), so each one must be exact.
+Claude applies these entries to repos (`guides/apply-update.md`), so each one must be exact.
 
 ## Versioning (semver)
 
@@ -24,6 +24,19 @@ Claude applies these entries to repos ([apply-update](guides/apply-update.md)), 
 - Owner decision: none | <the question to ask first>
 ```
 
+Name files as plain paths in backticks (`guides/migrate.md`), never as Markdown links. A section is pasted as-is into its GitHub release, where relative links don't resolve.
+
+## 0.1.1 (2026-12-03), patch
+
+Docs only: CHANGELOG sections paste cleanly into GitHub releases.
+
+### 0.1.1-1: Plain file paths in the CHANGELOG
+- Template: none (`CHANGELOG.md` and `README.md` in the kit only)
+- Action: skill-only (nothing to apply)
+- Text: CHANGELOG names files as plain paths, not links; README "Releasing" adds the GitHub release step
+- If the repo changed this file: not applicable
+- Owner decision: none
+
 ## 0.1.0 (2026-12-03), minor
 
 First release: templates, setup, migration and update guides, optional update check.
@@ -32,5 +45,5 @@ First release: templates, setup, migration and update guides, optional update ch
 - Template: all of `templates/`
 - Action: add
 - Text: the files as they are
-- If the repo changed this file: not applicable (first install; see [migrate](guides/migrate.md) for repos with an existing setup)
+- If the repo changed this file: not applicable (first install; see `guides/migrate.md` for repos with an existing setup)
 - Owner decision: which specialist skills to keep (setup step)
